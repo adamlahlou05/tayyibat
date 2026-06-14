@@ -1,0 +1,142 @@
+[
+  {
+    "id": "basics",
+    "nom_fr": "Bases, graisses et condiments",
+    "nom_ar": "الأساسيات والدهون والبهارات",
+    "icon": "grain",
+    "group": "allowed"
+  },
+  {
+    "id": "starches",
+    "nom_fr": "Feculents et cereales",
+    "nom_ar": "النشويات والحبوب",
+    "icon": "bakery_dining",
+    "group": "allowed"
+  },
+  {
+    "id": "fruits_allowed",
+    "nom_fr": "Fruits autorises",
+    "nom_ar": "الفواكه المسموحة",
+    "icon": "eco",
+    "group": "allowed"
+  },
+  {
+    "id": "meats",
+    "nom_fr": "Viandes et proteines",
+    "nom_ar": "اللحوم والبروتينات",
+    "icon": "kebab_dining",
+    "group": "allowed"
+  },
+  {
+    "id": "seafood",
+    "nom_fr": "Poissons et produits marins",
+    "nom_ar": "الأسماك والبروتين البحري",
+    "icon": "set_meal",
+    "group": "allowed"
+  },
+  {
+    "id": "birds_allowed",
+    "nom_fr": "Oiseaux autorises",
+    "nom_ar": "الطيور المسموحة",
+    "icon": "egg",
+    "group": "allowed"
+  },
+  {
+    "id": "honey_natural",
+    "nom_fr": "Miel et produits naturels",
+    "nom_ar": "العسل والمنتجات الطبيعية",
+    "icon": "water_drop",
+    "group": "allowed"
+  },
+  {
+    "id": "oils_vinegar",
+    "nom_fr": "Huiles naturelles et vinaigre",
+    "nom_ar": "الزيوت الطبيعية والخل",
+    "icon": "opacity",
+    "group": "allowed"
+  },
+  {
+    "id": "drinks_herbs",
+    "nom_fr": "Boissons chaudes et herbes",
+    "nom_ar": "المشروبات الساخنة والأعشاب",
+    "icon": "local_cafe",
+    "group": "allowed"
+  },
+  {
+    "id": "cheeses_allowed",
+    "nom_fr": "Fromages autorises",
+    "nom_ar": "الأجبان المسموحة",
+    "icon": "lunch_dining",
+    "group": "allowed"
+  },
+  {
+    "id": "sweets_natural",
+    "nom_fr": "Douceurs naturelles",
+    "nom_ar": "الحلويات الطبيعية",
+    "icon": "cookie",
+    "group": "allowed"
+  },
+  {
+    "id": "forbidden_poultry_eggs",
+    "nom_fr": "Volailles et oeufs interdits",
+    "nom_ar": "الدواجن والبيض الممنوع",
+    "icon": "egg",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_dairy",
+    "nom_fr": "Laitages interdits",
+    "nom_ar": "الألبان الممنوعة",
+    "icon": "icecream",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_cheeses",
+    "nom_fr": "Fromages interdits",
+    "nom_ar": "الأجبان الممنوعة",
+    "icon": "lunch_dining",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_flour_bakery",
+    "nom_fr": "Farines et boulangerie interdites",
+    "nom_ar": "الدقيق والمخبوزات الممنوعة",
+    "icon": "bakery_dining",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_starches",
+    "nom_fr": "Feculents transformes interdits",
+    "nom_ar": "النشويات المصنعة الممنوعة",
+    "icon": "ramen_dining",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_drinks",
+    "nom_fr": "Boissons industrielles interdites",
+    "nom_ar": "المشروبات الصناعية الممنوعة",
+    "icon": "local_drink",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_legumes_greens",
+    "nom_fr": "Legumineuses et feuilles interdites",
+    "nom_ar": "البقوليات والورقيات الممنوعة",
+    "icon": "spa",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_fruits_vegetables",
+    "nom_fr": "Fruits et legumes interdits",
+    "nom_ar": "الفواكه والخضروات الممنوعة",
+    "icon": "eco",
+    "group": "forbidden"
+  },
+  {
+    "id": "forbidden_meds_industrial",
+    "nom_fr": "Medicaments / industriels - prudence",
+    "nom_ar": "الأدوية والصناعية - تنبيه طبي",
+    "icon": "medication",
+    "group": "caution"
+  }
+]

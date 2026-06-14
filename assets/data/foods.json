@@ -1,0 +1,2843 @@
+[
+  {
+    "id": "riz_blanc_egyptien",
+    "nom_fr": "Riz blanc egyptien",
+    "nom_ar": "الأرز الأبيض المصري",
+    "synonymes_fr": [
+      "riz",
+      "riz blanc"
+    ],
+    "synonymes_ar": [
+      "أرز",
+      "رز"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Base du systeme selon le document.",
+    "description_ar": "حسب الوثيقة، الأرز الأبيض المصري من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "riz_blanc_egyptien.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "huile_olive_vierge",
+    "nom_fr": "Huile d'olive vierge",
+    "nom_ar": "زيت الزيتون البكر",
+    "synonymes_fr": [
+      "huile d'olive"
+    ],
+    "synonymes_ar": [
+      "زيت زيتون"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Pour l'alimentation et la cuisine selon le document.",
+    "description_ar": "حسب الوثيقة، زيت الزيتون البكر من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "huile_olive_vierge.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "beurre_beldi",
+    "nom_fr": "Beurre naturel / beldi",
+    "nom_ar": "الزبدة البلدي الطبيعية",
+    "synonymes_fr": [
+      "beurre"
+    ],
+    "synonymes_ar": [
+      "زبدة"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Graisse naturelle selon le document.",
+    "description_ar": "حسب الوثيقة، الزبدة البلدي الطبيعية من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "beurre_beldi.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "ghee_beldi",
+    "nom_fr": "Smen / ghee beldi naturel",
+    "nom_ar": "السمن البلدي الطبيعي",
+    "synonymes_fr": [
+      "smen",
+      "ghee"
+    ],
+    "synonymes_ar": [
+      "سمن"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Graisse naturelle selon le document.",
+    "description_ar": "حسب الوثيقة، السمن البلدي الطبيعي من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "ghee_beldi.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "sucre_naturel",
+    "nom_fr": "Sucre naturel",
+    "nom_ar": "السكر الطبيعي",
+    "synonymes_fr": [
+      "sucre"
+    ],
+    "synonymes_ar": [
+      "سكر"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionne comme autorise dans le document ; a consommer avec prudence.",
+    "description_ar": "حسب الوثيقة، السكر الطبيعي من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "sucre_naturel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "creme_naturelle",
+    "nom_fr": "Creme / qachta naturelle",
+    "nom_ar": "القشطة الطبيعية",
+    "synonymes_fr": [
+      "qachta",
+      "kachta",
+      "creme"
+    ],
+    "synonymes_ar": [
+      "قشطة"
+    ],
+    "categorie": "basics",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، القشطة الطبيعية من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "creme_naturelle.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "tahini_sesame",
+    "nom_fr": "Tahini / pate de sesame",
+    "nom_ar": "الطحينة الطبيعية",
+    "synonymes_fr": [
+      "tahini",
+      "tahina"
+    ],
+    "synonymes_ar": [
+      "طحينة"
+    ],
+    "categorie": "basics",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Sesame naturel sans additifs selon le document.",
+    "description_ar": "حسب الوثيقة، الطحينة الطبيعية من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "tahini_sesame.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "confiture_naturelle",
+    "nom_fr": "Confitures naturelles",
+    "nom_ar": "مربيات طبيعية",
+    "synonymes_fr": [
+      "confiture",
+      "mrabba"
+    ],
+    "synonymes_ar": [
+      "مربى"
+    ],
+    "categorie": "basics",
+    "statut": "occasional",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Figue, abricot, fraise selon le document.",
+    "description_ar": "حسب الوثيقة، مربيات طبيعية يُؤكل أحياناً فقط.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "confiture_naturelle.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pomme_de_terre",
+    "nom_fr": "Pomme de terre",
+    "nom_ar": "البطاطا / البطاطس",
+    "synonymes_fr": [
+      "patate",
+      "pommes de terre"
+    ],
+    "synonymes_ar": [
+      "بطاطس",
+      "بطاطا"
+    ],
+    "categorie": "starches",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Bouillie, grillee, frite ou puree selon le document.",
+    "description_ar": "حسب الوثيقة، البطاطا / البطاطس من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "pomme_de_terre.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "patate_douce",
+    "nom_fr": "Patate douce",
+    "nom_ar": "البطاطا الحلوة",
+    "synonymes_fr": [
+      "patate douce"
+    ],
+    "synonymes_ar": [
+      "بطاطا حلوة"
+    ],
+    "categorie": "starches",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Base autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، البطاطا الحلوة من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "patate_douce.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "riz_types",
+    "nom_fr": "Riz (divers types)",
+    "nom_ar": "الأرز بأنواعه",
+    "synonymes_fr": [
+      "riz",
+      "basmati"
+    ],
+    "synonymes_ar": [
+      "أرز",
+      "رز"
+    ],
+    "categorie": "starches",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Blanc, basmati, thai, brun selon le document.",
+    "description_ar": "حسب الوثيقة، الأرز بأنواعه من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "riz_types.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "toast_ble_complet",
+    "nom_fr": "Toast de ble complet",
+    "nom_ar": "توست القمح الكامل",
+    "synonymes_fr": [
+      "pain complet",
+      "toast"
+    ],
+    "synonymes_ar": [
+      "توست",
+      "قمح كامل"
+    ],
+    "categorie": "starches",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise en quantite raisonnable selon le document.",
+    "description_ar": "حسب الوثيقة، توست القمح الكامل من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "toast_ble_complet.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "popcorn_naturel",
+    "nom_fr": "Popcorn naturel",
+    "nom_ar": "فشار الذرة الطبيعي",
+    "synonymes_fr": [
+      "popcorn",
+      "pop corn"
+    ],
+    "synonymes_ar": [
+      "فشار"
+    ],
+    "categorie": "starches",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : A intervalles selon le document.",
+    "description_ar": "حسب الوثيقة، فشار الذرة الطبيعي من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "popcorn_naturel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "mais",
+    "nom_fr": "Mais",
+    "nom_ar": "الذرة",
+    "synonymes_fr": [
+      "mais"
+    ],
+    "synonymes_ar": [
+      "ذرة"
+    ],
+    "categorie": "starches",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : A intervalles selon le document.",
+    "description_ar": "حسب الوثيقة، الذرة من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "mais.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "raisin",
+    "nom_fr": "Raisin",
+    "nom_ar": "العنب",
+    "synonymes_fr": [
+      "raisins",
+      "3enab"
+    ],
+    "synonymes_ar": [
+      "عنب"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Noir, rouge ou vert selon le document.",
+    "description_ar": "حسب الوثيقة، العنب من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "raisin.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "grenade",
+    "nom_fr": "Grenade",
+    "nom_ar": "الرمان",
+    "synonymes_fr": [
+      "grenade",
+      "rommane"
+    ],
+    "synonymes_ar": [
+      "رمان"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fraiche ou en jus, sans graines selon le document.",
+    "description_ar": "حسب الوثيقة، الرمان من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "grenade.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pomme_epluchee",
+    "nom_fr": "Pomme epluchee",
+    "nom_ar": "التفاح المقشر",
+    "synonymes_fr": [
+      "pomme",
+      "pommes"
+    ],
+    "synonymes_ar": [
+      "تفاح"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Sans peau selon le document.",
+    "description_ar": "حسب الوثيقة، التفاح المقشر من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "pomme_epluchee.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "banane",
+    "nom_fr": "Banane",
+    "nom_ar": "الموز",
+    "synonymes_fr": [
+      "bananes"
+    ],
+    "synonymes_ar": [
+      "موز"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Quantites moderees selon le document.",
+    "description_ar": "حسب الوثيقة، الموز من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "banane.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "cerise",
+    "nom_fr": "Cerise",
+    "nom_ar": "الكرز",
+    "synonymes_fr": [
+      "cerises",
+      "krez",
+      "keriz"
+    ],
+    "synonymes_ar": [
+      "كرز",
+      "كريز"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Cerise / krez, non quotidien selon le document.",
+    "description_ar": "حسب الوثيقة، الكرز من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [
+      "raisin",
+      "grenade",
+      "fraise"
+    ],
+    "image": "cerise.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "fraise",
+    "nom_fr": "Fraise",
+    "nom_ar": "الفراولة",
+    "synonymes_fr": [
+      "fraises"
+    ],
+    "synonymes_ar": [
+      "فراولة"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fraiche, quantite a surveiller selon le document.",
+    "description_ar": "حسب الوثيقة، الفراولة من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "fraise.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "abricot",
+    "nom_fr": "Abricot",
+    "nom_ar": "المشمش",
+    "synonymes_fr": [
+      "abricots"
+    ],
+    "synonymes_ar": [
+      "مشمش"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، المشمش من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "abricot.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "prune",
+    "nom_fr": "Prune / pruneau",
+    "nom_ar": "البرقوق",
+    "synonymes_fr": [
+      "prunes",
+      "pruneau"
+    ],
+    "synonymes_ar": [
+      "برقوق"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Associe a l'abricot selon le document.",
+    "description_ar": "حسب الوثيقة، البرقوق من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "prune.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "goyave_sans_graines",
+    "nom_fr": "Goyave sans graines",
+    "nom_ar": "الجوافة بدون بذر",
+    "synonymes_fr": [
+      "goyave"
+    ],
+    "synonymes_ar": [
+      "جوافة"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "occasional",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Occasionnel selon le document.",
+    "description_ar": "حسب الوثيقة، الجوافة بدون بذر يُؤكل أحياناً فقط.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "goyave_sans_graines.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "figue",
+    "nom_fr": "Figue",
+    "nom_ar": "التين",
+    "synonymes_fr": [
+      "figues"
+    ],
+    "synonymes_ar": [
+      "تين"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fruit autorise selon le document.",
+    "description_ar": "حسب الوثيقة، التين من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "figue.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "dattes",
+    "nom_fr": "Dattes",
+    "nom_ar": "التمر",
+    "synonymes_fr": [
+      "datte",
+      "tamr",
+      "balah"
+    ],
+    "synonymes_ar": [
+      "تمر",
+      "بلح"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "daily",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Sept dattes a jeun mentionnees dans le document.",
+    "description_ar": "حسب الوثيقة، التمر يُؤخذ يومياً.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "dattes.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "fruits_secs",
+    "nom_fr": "Fruits secs naturels",
+    "nom_ar": "الفواكه المجففة الطبيعية",
+    "synonymes_fr": [
+      "fruits secs"
+    ],
+    "synonymes_ar": [
+      "فواكه مجففة"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Avec miel en quantites moderees selon le document.",
+    "description_ar": "حسب الوثيقة، الفواكه المجففة الطبيعية من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "fruits_secs.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "jus_emballes_naturels",
+    "nom_fr": "Jus naturels emballes",
+    "nom_ar": "العصائر المعلبة الطبيعية",
+    "synonymes_fr": [
+      "jus"
+    ],
+    "synonymes_ar": [
+      "عصير"
+    ],
+    "categorie": "fruits_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Goyave, raisin, cerise, baies, qamar al-din selon le document.",
+    "description_ar": "حسب الوثيقة، العصائر المعلبة الطبيعية من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "jus_emballes_naturels.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "veau",
+    "nom_fr": "Viande de veau",
+    "nom_ar": "لحم البتلو",
+    "synonymes_fr": [
+      "veau"
+    ],
+    "synonymes_ar": [
+      "بتلو",
+      "عجل"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Viande rouge autorisee en rotation selon le document.",
+    "description_ar": "حسب الوثيقة، لحم البتلو من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "veau.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "boeuf_buffle",
+    "nom_fr": "Boeuf / buffle",
+    "nom_ar": "اللحم البقري والجاموسي",
+    "synonymes_fr": [
+      "boeuf",
+      "buffle"
+    ],
+    "synonymes_ar": [
+      "لحم بقري",
+      "جاموس"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، اللحم البقري والجاموسي من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "boeuf_buffle.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "chameau",
+    "nom_fr": "Viande de chameau",
+    "nom_ar": "لحم الإبل",
+    "synonymes_fr": [
+      "chameau",
+      "dromadaire"
+    ],
+    "synonymes_ar": [
+      "إبل",
+      "جمل"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Cite comme excellent selon le document.",
+    "description_ar": "حسب الوثيقة، لحم الإبل من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "chameau.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "agneau_mouton",
+    "nom_fr": "Agneau / mouton",
+    "nom_ar": "لحم الضأن / الخروف",
+    "synonymes_fr": [
+      "agneau",
+      "mouton"
+    ],
+    "synonymes_ar": [
+      "ضأن",
+      "خروف"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Une fois par semaine selon le document.",
+    "description_ar": "حسب الوثيقة، لحم الضأن / الخروف من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "agneau_mouton.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "chevre",
+    "nom_fr": "Viande de chevre",
+    "nom_ar": "لحم الماعز",
+    "synonymes_fr": [
+      "chevre"
+    ],
+    "synonymes_ar": [
+      "ماعز"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionnee comme autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، لحم الماعز من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "chevre.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "lapin",
+    "nom_fr": "Lapin",
+    "nom_ar": "الأرانب",
+    "synonymes_fr": [
+      "lapin"
+    ],
+    "synonymes_ar": [
+      "أرنب",
+      "أرانب"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Non quotidien selon le document.",
+    "description_ar": "حسب الوثيقة، الأرانب من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "lapin.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "foie_sauf_poulet",
+    "nom_fr": "Foie (sauf poulet)",
+    "nom_ar": "الكبدة ما عدا الدجاج",
+    "synonymes_fr": [
+      "foie"
+    ],
+    "synonymes_ar": [
+      "كبدة"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Foie autorise sauf celui de poulet selon le document.",
+    "description_ar": "حسب الوثيقة، الكبدة ما عدا الدجاج من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "foie_sauf_poulet.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "moelle_pieds",
+    "nom_fr": "Moelle / pieds / collagenes",
+    "nom_ar": "الممبار والكوارع",
+    "synonymes_fr": [
+      "moelle",
+      "pieds",
+      "kaware3"
+    ],
+    "synonymes_ar": [
+      "كوارع",
+      "ممبار"
+    ],
+    "categorie": "meats",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionne comme autorise selon le document.",
+    "description_ar": "حسب الوثيقة، الممبار والكوارع من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "moelle_pieds.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "sardine",
+    "nom_fr": "Sardine fraiche",
+    "nom_ar": "السردين الطازج",
+    "synonymes_fr": [
+      "sardine",
+      "sardines"
+    ],
+    "synonymes_ar": [
+      "سردين"
+    ],
+    "categorie": "seafood",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Poisson de mer naturel selon le document.",
+    "description_ar": "حسب الوثيقة، السردين الطازج من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "sardine.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "poissons_mer",
+    "nom_fr": "Poissons de mer",
+    "nom_ar": "الأسماك البحرية",
+    "synonymes_fr": [
+      "poisson",
+      "poissons"
+    ],
+    "synonymes_ar": [
+      "سمك",
+      "أسماك"
+    ],
+    "categorie": "seafood",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Poisson naturel, non d'elevage, selon le document.",
+    "description_ar": "حسب الوثيقة، الأسماك البحرية من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "poissons_mer.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "maquereau",
+    "nom_fr": "Maquereau / grands poissons",
+    "nom_ar": "الماكريل / الأسماك الكبيرة",
+    "synonymes_fr": [
+      "maquereau"
+    ],
+    "synonymes_ar": [
+      "ماكريل"
+    ],
+    "categorie": "seafood",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، الماكريل / الأسماك الكبيرة من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "maquereau.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pigeon",
+    "nom_fr": "Pigeon",
+    "nom_ar": "الحمام",
+    "synonymes_fr": [
+      "pigeon"
+    ],
+    "synonymes_ar": [
+      "حمام"
+    ],
+    "categorie": "birds_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Oiseau autorise selon le document.",
+    "description_ar": "حسب الوثيقة، الحمام من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "pigeon.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "caille_oiseaux_migrateurs",
+    "nom_fr": "Caille / oiseaux migrateurs",
+    "nom_ar": "السمان والطيور المهاجرة",
+    "synonymes_fr": [
+      "caille",
+      "cailles"
+    ],
+    "synonymes_ar": [
+      "سمان"
+    ],
+    "categorie": "birds_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorises selon le document.",
+    "description_ar": "حسب الوثيقة، السمان والطيور المهاجرة من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "caille_oiseaux_migrateurs.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "miel_naturel",
+    "nom_fr": "Miel naturel",
+    "nom_ar": "عسل النحل الطبيعي",
+    "synonymes_fr": [
+      "miel"
+    ],
+    "synonymes_ar": [
+      "عسل"
+    ],
+    "categorie": "honey_natural",
+    "statut": "daily",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Une cuillere a jeun selon le document.",
+    "description_ar": "حسب الوثيقة، عسل النحل الطبيعي يُؤخذ يومياً.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "miel_naturel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "miel_noir",
+    "nom_fr": "Melasse / miel noir",
+    "nom_ar": "العسل الأسود",
+    "synonymes_fr": [
+      "melasse",
+      "miel noir"
+    ],
+    "synonymes_ar": [
+      "عسل أسود"
+    ],
+    "categorie": "honey_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Cite comme source de fer dans le document.",
+    "description_ar": "حسب الوثيقة، العسل الأسود من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "miel_noir.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "cire_miel",
+    "nom_fr": "Cire de miel",
+    "nom_ar": "شمع العسل",
+    "synonymes_fr": [
+      "cire de miel"
+    ],
+    "synonymes_ar": [
+      "شمع عسل"
+    ],
+    "categorie": "honey_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، شمع العسل من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "cire_miel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "gelee_royale",
+    "nom_fr": "Gelee royale",
+    "nom_ar": "غذاء الملكات",
+    "synonymes_fr": [
+      "gelee royale"
+    ],
+    "synonymes_ar": [
+      "غذاء ملكات"
+    ],
+    "categorie": "honey_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Produit naturel selon le document.",
+    "description_ar": "حسب الوثيقة، غذاء الملكات من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "gelee_royale.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pollen",
+    "nom_fr": "Pollen",
+    "nom_ar": "حبوب اللقاح",
+    "synonymes_fr": [
+      "pollen"
+    ],
+    "synonymes_ar": [
+      "حبوب لقاح"
+    ],
+    "categorie": "honey_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Produit naturel selon le document.",
+    "description_ar": "حسب الوثيقة، حبوب اللقاح من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "pollen.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "huile_tournesol_mais",
+    "nom_fr": "Huile de tournesol ou mais",
+    "nom_ar": "زيت عباد الشمس / الذرة",
+    "synonymes_fr": [
+      "huile tournesol"
+    ],
+    "synonymes_ar": [
+      "زيت عباد الشمس"
+    ],
+    "categorie": "oils_vinegar",
+    "statut": "daily",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Pour cuisson et friture selon le document.",
+    "description_ar": "حسب الوثيقة، زيت عباد الشمس / الذرة يُؤخذ يومياً.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "huile_tournesol_mais.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "vinaigre_naturel",
+    "nom_fr": "Vinaigre naturel",
+    "nom_ar": "الخل الطبيعي",
+    "synonymes_fr": [
+      "vinaigre"
+    ],
+    "synonymes_ar": [
+      "خل"
+    ],
+    "categorie": "oils_vinegar",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Dans l'eau apres le repas selon le document.",
+    "description_ar": "حسب الوثيقة، الخل الطبيعي من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "vinaigre_naturel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "olives",
+    "nom_fr": "Olives",
+    "nom_ar": "الزيتون",
+    "synonymes_fr": [
+      "olive",
+      "olives"
+    ],
+    "synonymes_ar": [
+      "زيتون"
+    ],
+    "categorie": "oils_vinegar",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Kalamata et autres types selon le document.",
+    "description_ar": "حسب الوثيقة، الزيتون من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "olives.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "vinaigre_vivant",
+    "nom_fr": "Vinaigre vivant naturel",
+    "nom_ar": "الخل الطبيعي الحي",
+    "synonymes_fr": [
+      "vinaigre vivant"
+    ],
+    "synonymes_ar": [
+      "خل حي"
+    ],
+    "categorie": "oils_vinegar",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionne avec fermentation selon le document.",
+    "description_ar": "حسب الوثيقة، الخل الطبيعي الحي من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "vinaigre_vivant.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "huile_olive_salade",
+    "nom_fr": "Huile d'olive pour salade",
+    "nom_ar": "زيت الزيتون البلدي",
+    "synonymes_fr": [
+      "huile olive salade"
+    ],
+    "synonymes_ar": [
+      "زيت زيتون بلدي"
+    ],
+    "categorie": "oils_vinegar",
+    "statut": "essential",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Pour salade, pas de friture profonde selon le document.",
+    "description_ar": "حسب الوثيقة، زيت الزيتون البلدي من أساسيات النظام.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "huile_olive_salade.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "cafe_turc",
+    "nom_fr": "Cafe turc",
+    "nom_ar": "القهوة التركية",
+    "synonymes_fr": [
+      "cafe",
+      "café"
+    ],
+    "synonymes_ar": [
+      "قهوة"
+    ],
+    "categorie": "drinks_herbs",
+    "statut": "daily",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، القهوة التركية يُؤخذ يومياً.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "cafe_turc.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "the_vert",
+    "nom_fr": "The vert",
+    "nom_ar": "الشاي الأخضر",
+    "synonymes_fr": [
+      "the vert",
+      "thé vert"
+    ],
+    "synonymes_ar": [
+      "شاي أخضر"
+    ],
+    "categorie": "drinks_herbs",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Alternative au the noir selon le document.",
+    "description_ar": "حسب الوثيقة، الشاي الأخضر من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "the_vert.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "thym_zaatar",
+    "nom_fr": "Thym / zaatar",
+    "nom_ar": "الزعتر",
+    "synonymes_fr": [
+      "thym",
+      "zaatar",
+      "za3tar"
+    ],
+    "synonymes_ar": [
+      "زعتر"
+    ],
+    "categorie": "drinks_herbs",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Avec la nourriture ou en infusion selon le document.",
+    "description_ar": "حسب الوثيقة، الزعتر من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "thym_zaatar.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "anis_carvi",
+    "nom_fr": "Anis / carvi / cumin",
+    "nom_ar": "الينسون والكراوية والكمون",
+    "synonymes_fr": [
+      "anis",
+      "carvi",
+      "cumin"
+    ],
+    "synonymes_ar": [
+      "ينسون",
+      "كراوية",
+      "كمون"
+    ],
+    "categorie": "drinks_herbs",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Herbes digestives selon le document.",
+    "description_ar": "حسب الوثيقة، الينسون والكراوية والكمون من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "anis_carvi.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "gouda",
+    "nom_fr": "Gouda",
+    "nom_ar": "جبنة جودة",
+    "synonymes_fr": [
+      "gouda"
+    ],
+    "synonymes_ar": [
+      "جودة"
+    ],
+    "categorie": "cheeses_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fromage cuit / fermente selon le document.",
+    "description_ar": "حسب الوثيقة، جبنة جودة من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "gouda.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "edam_flamand",
+    "nom_fr": "Edam / flamand",
+    "nom_ar": "جبنة فلمنك / إدام",
+    "synonymes_fr": [
+      "edam",
+      "flamand"
+    ],
+    "synonymes_ar": [
+      "فلمنك",
+      "إدام"
+    ],
+    "categorie": "cheeses_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، جبنة فلمنك / إدام من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "edam_flamand.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "mozzarella",
+    "nom_fr": "Mozzarella naturelle",
+    "nom_ar": "جبنة موتزاريلا",
+    "synonymes_fr": [
+      "mozzarella"
+    ],
+    "synonymes_ar": [
+      "موتزاريلا"
+    ],
+    "categorie": "cheeses_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، جبنة موتزاريلا من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "mozzarella.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "cheddar",
+    "nom_fr": "Cheddar",
+    "nom_ar": "جبنة شيدر",
+    "synonymes_fr": [
+      "cheddar"
+    ],
+    "synonymes_ar": [
+      "شيدر"
+    ],
+    "categorie": "cheeses_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorise selon le document.",
+    "description_ar": "حسب الوثيقة، جبنة شيدر من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "cheddar.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "roquefort",
+    "nom_fr": "Roquefort / fromage fort",
+    "nom_ar": "جبنة ريكفورد",
+    "synonymes_fr": [
+      "roquefort"
+    ],
+    "synonymes_ar": [
+      "ريكفورد"
+    ],
+    "categorie": "cheeses_allowed",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fromage fermente fort autorise selon le document.",
+    "description_ar": "حسب الوثيقة، جبنة ريكفورد من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "roquefort.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "halva_tahini",
+    "nom_fr": "Halva tahini",
+    "nom_ar": "حلاوة طحينية",
+    "synonymes_fr": [
+      "halva",
+      "halawa"
+    ],
+    "synonymes_ar": [
+      "حلاوة طحينية"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionnee comme autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، حلاوة طحينية من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "halva_tahini.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "nougat_moulid",
+    "nom_fr": "Nougat / confiserie du moulid",
+    "nom_ar": "حلاوة المولد / نوجا",
+    "synonymes_fr": [
+      "nougat"
+    ],
+    "synonymes_ar": [
+      "نوجا",
+      "حلاوة مولد"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، حلاوة المولد / نوجا من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "nougat_moulid.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "nutella",
+    "nom_fr": "Nutella",
+    "nom_ar": "نوتيلا",
+    "synonymes_fr": [
+      "nutella"
+    ],
+    "synonymes_ar": [
+      "نوتيلا"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "daily",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Classee autorisee matin/soir dans le document ; prudence nutritionnelle.",
+    "description_ar": "حسب الوثيقة، نوتيلا يُؤخذ يومياً.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "nutella.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "chocolat_noir",
+    "nom_fr": "Chocolat noir 70% / cacao",
+    "nom_ar": "الشوكولاتة الداكنة",
+    "synonymes_fr": [
+      "chocolat",
+      "cacao"
+    ],
+    "synonymes_ar": [
+      "شوكولاتة"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "occasional",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Occasionnel selon le document.",
+    "description_ar": "حسب الوثيقة، الشوكولاتة الداكنة يُؤكل أحياناً فقط.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "chocolat_noir.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "noix",
+    "nom_fr": "Noix",
+    "nom_ar": "الجوز",
+    "synonymes_fr": [
+      "noix"
+    ],
+    "synonymes_ar": [
+      "جوز"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Fruit a coque selon le document.",
+    "description_ar": "حسب الوثيقة، الجوز من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "noix.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pistache",
+    "nom_fr": "Pistache",
+    "nom_ar": "الفستق",
+    "synonymes_fr": [
+      "pistache"
+    ],
+    "synonymes_ar": [
+      "فستق"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، الفستق من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "pistache.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "amande",
+    "nom_fr": "Amande",
+    "nom_ar": "اللوز",
+    "synonymes_fr": [
+      "amande",
+      "amandes"
+    ],
+    "synonymes_ar": [
+      "لوز"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، اللوز من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "amande.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "noix_cajou",
+    "nom_fr": "Noix de cajou",
+    "nom_ar": "الكاجو",
+    "synonymes_fr": [
+      "cajou"
+    ],
+    "synonymes_ar": [
+      "كاجو"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Autorisee selon le document.",
+    "description_ar": "حسب الوثيقة، الكاجو من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "noix_cajou.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "encens_oliban",
+    "nom_fr": "Encens oliban",
+    "nom_ar": "اللبان الذكر",
+    "synonymes_fr": [
+      "oliban",
+      "encens"
+    ],
+    "synonymes_ar": [
+      "لبان"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Usage naturel selon le document ; pas de promesse medicale.",
+    "description_ar": "حسب الوثيقة، اللبان الذكر من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "encens_oliban.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "mastic",
+    "nom_fr": "Mastic grec",
+    "nom_ar": "المستكة اليوناني",
+    "synonymes_fr": [
+      "mastic"
+    ],
+    "synonymes_ar": [
+      "مستكة"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "weekly",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Mentionne avec beurre de coco selon le document ; prudence.",
+    "description_ar": "حسب الوثيقة، المستكة اليوناني من المسموح بتكرار أسبوعي.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "mastic.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "courgette_aubergine_farcie",
+    "nom_fr": "Courgette / aubergine farcie",
+    "nom_ar": "محشي الكوسا والباذنجان",
+    "synonymes_fr": [
+      "mahshi",
+      "farci"
+    ],
+    "synonymes_ar": [
+      "محشي"
+    ],
+    "categorie": "sweets_natural",
+    "statut": "occasional",
+    "autorisation_document": "allowed",
+    "description_fr": "Selon le document : Legumes cuits/farcis autorises dans ce contexte selon le document.",
+    "description_ar": "حسب الوثيقة، محشي الكوسا والباذنجان يُؤكل أحياناً فقط.",
+    "recommandation_fr": "Information documentaire, sans promesse medicale. Respecter la frequence indiquee.",
+    "recommandation_ar": "معلومة من الوثيقة بدون أي وعد طبي. التزم بالتكرار المذكور.",
+    "alternatives_ids": [],
+    "image": "courgette_aubergine_farcie.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "poulet",
+    "nom_fr": "Poulet / volaille industrielle",
+    "nom_ar": "الدجاج والفراخ",
+    "synonymes_fr": [
+      "poulet",
+      "volaille",
+      "poule",
+      "farkha"
+    ],
+    "synonymes_ar": [
+      "دجاج",
+      "فراخ",
+      "دواجن"
+    ],
+    "categorie": "forbidden_poultry_eggs",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Poulet et volailles d'elevage interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الدجاج والفراخ من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "pigeon",
+      "caille_oiseaux_migrateurs",
+      "veau",
+      "lapin",
+      "sardine"
+    ],
+    "image": "poulet.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "oeufs",
+    "nom_fr": "Oeufs (tous types)",
+    "nom_ar": "البيض بجميع أنواعه",
+    "synonymes_fr": [
+      "oeuf",
+      "oeufs",
+      "œuf",
+      "œufs"
+    ],
+    "synonymes_ar": [
+      "بيض",
+      "بيضة"
+    ],
+    "categorie": "forbidden_poultry_eggs",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Oeufs (tous types) interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البيض بجميع أنواعه من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "veau",
+      "sardine",
+      "poissons_mer"
+    ],
+    "image": "oeufs.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "canard_oie",
+    "nom_fr": "Canard et oie",
+    "nom_ar": "البط والأوز",
+    "synonymes_fr": [
+      "canard",
+      "oie"
+    ],
+    "synonymes_ar": [
+      "بط",
+      "أوز"
+    ],
+    "categorie": "forbidden_poultry_eggs",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Canard et oie interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البط والأوز من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "pigeon",
+      "caille_oiseaux_migrateurs"
+    ],
+    "image": "canard_oie.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "dinde",
+    "nom_fr": "Dinde",
+    "nom_ar": "الديك الرومي",
+    "synonymes_fr": [
+      "dinde"
+    ],
+    "synonymes_ar": [
+      "ديك رومي"
+    ],
+    "categorie": "forbidden_poultry_eggs",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Dinde interdite selon le document.",
+    "description_ar": "حسب الوثيقة، الديك الرومي من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "veau",
+      "boeuf_buffle",
+      "agneau_mouton"
+    ],
+    "image": "dinde.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "lait",
+    "nom_fr": "Lait (tous types)",
+    "nom_ar": "اللبن بجميع أنواعه",
+    "synonymes_fr": [
+      "lait"
+    ],
+    "synonymes_ar": [
+      "لبن",
+      "حليب"
+    ],
+    "categorie": "forbidden_dairy",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Lait (tous types) interdit selon le document.",
+    "description_ar": "حسب الوثيقة، اللبن بجميع أنواعه من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "beurre_beldi",
+      "ghee_beldi",
+      "creme_naturelle"
+    ],
+    "image": "lait.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "yaourt",
+    "nom_fr": "Yaourt",
+    "nom_ar": "الزبادي بكل أنواعه",
+    "synonymes_fr": [
+      "yaourt",
+      "yogourt"
+    ],
+    "synonymes_ar": [
+      "زبادي"
+    ],
+    "categorie": "forbidden_dairy",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Yaourt interdit selon le document.",
+    "description_ar": "حسب الوثيقة، الزبادي بكل أنواعه من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "vinaigre_naturel",
+      "miel_naturel"
+    ],
+    "image": "yaourt.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "labneh_creme_indus",
+    "nom_fr": "Labneh / creme industrielle",
+    "nom_ar": "اللبنة والكريمة",
+    "synonymes_fr": [
+      "labneh",
+      "labne"
+    ],
+    "synonymes_ar": [
+      "لبنة",
+      "كريمة"
+    ],
+    "categorie": "forbidden_dairy",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Labneh / creme industrielle interdits selon le document.",
+    "description_ar": "حسب الوثيقة، اللبنة والكريمة من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "beurre_beldi",
+      "creme_naturelle"
+    ],
+    "image": "labneh_creme_indus.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "lait_poudre",
+    "nom_fr": "Lait en poudre",
+    "nom_ar": "اللبن البودرة",
+    "synonymes_fr": [
+      "lait poudre"
+    ],
+    "synonymes_ar": [
+      "لبن بودرة"
+    ],
+    "categorie": "forbidden_dairy",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Lait en poudre a eviter selon le document.",
+    "description_ar": "حسب الوثيقة، اللبن البودرة من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "beurre_beldi",
+      "creme_naturelle"
+    ],
+    "image": "lait_poudre.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "fromage_blanc",
+    "nom_fr": "Fromage blanc",
+    "nom_ar": "الجبنة البيضاء",
+    "synonymes_fr": [
+      "fromage blanc"
+    ],
+    "synonymes_ar": [
+      "جبنة بيضاء"
+    ],
+    "categorie": "forbidden_cheeses",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Fromage blanc interdit selon le document.",
+    "description_ar": "حسب الوثيقة، الجبنة البيضاء من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "gouda",
+      "cheddar",
+      "mozzarella",
+      "edam_flamand"
+    ],
+    "image": "fromage_blanc.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "fromage_cottage",
+    "nom_fr": "Fromage cottage / quraish",
+    "nom_ar": "جبن القريش",
+    "synonymes_fr": [
+      "cottage",
+      "quraish",
+      "qarich"
+    ],
+    "synonymes_ar": [
+      "قريش"
+    ],
+    "categorie": "forbidden_cheeses",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Fromage cottage / quraish interdit selon le document.",
+    "description_ar": "حسب الوثيقة، جبن القريش من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "gouda",
+      "roquefort"
+    ],
+    "image": "fromage_cottage.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "fromage_creme",
+    "nom_fr": "Fromage cremeux / a tartiner",
+    "nom_ar": "الجبن الكريمي",
+    "synonymes_fr": [
+      "fromage creme",
+      "tartiner"
+    ],
+    "synonymes_ar": [
+      "جبن كريمي"
+    ],
+    "categorie": "forbidden_cheeses",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Fromage cremeux / a tartiner interdit selon le document.",
+    "description_ar": "حسب الوثيقة، الجبن الكريمي من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "creme_naturelle",
+      "gouda"
+    ],
+    "image": "fromage_creme.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "farine_blanche",
+    "nom_fr": "Farine blanche et derives",
+    "nom_ar": "الدقيق الأبيض ومشتقاته",
+    "synonymes_fr": [
+      "farine"
+    ],
+    "synonymes_ar": [
+      "دقيق",
+      "طحين"
+    ],
+    "categorie": "forbidden_flour_bakery",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Farine blanche et derives interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الدقيق الأبيض ومشتقاته من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "toast_ble_complet",
+      "riz_types",
+      "pomme_de_terre"
+    ],
+    "image": "farine_blanche.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pates",
+    "nom_fr": "Pates / macaroni",
+    "nom_ar": "المكرونة بأنواعها",
+    "synonymes_fr": [
+      "pates",
+      "macaroni",
+      "spaghetti"
+    ],
+    "synonymes_ar": [
+      "مكرونة"
+    ],
+    "categorie": "forbidden_flour_bakery",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Pates / macaroni interdits selon le document.",
+    "description_ar": "حسب الوثيقة، المكرونة بأنواعها من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "riz_types"
+    ],
+    "image": "pates.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pain_traditionnel",
+    "nom_fr": "Pain baladi, shami, fino",
+    "nom_ar": "العيش البلدي والشامي والفينو",
+    "synonymes_fr": [
+      "pain",
+      "baladi",
+      "3eish"
+    ],
+    "synonymes_ar": [
+      "عيش",
+      "خبز"
+    ],
+    "categorie": "forbidden_flour_bakery",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Pain baladi, shami, fino interdits selon le document.",
+    "description_ar": "حسب الوثيقة، العيش البلدي والشامي والفينو من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "toast_ble_complet"
+    ],
+    "image": "pain_traditionnel.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "croissant_viennoiseries",
+    "nom_fr": "Croissant et viennoiseries",
+    "nom_ar": "الكرواسون والمعجنات",
+    "synonymes_fr": [
+      "croissant",
+      "viennoiserie"
+    ],
+    "synonymes_ar": [
+      "كرواسون",
+      "معجنات"
+    ],
+    "categorie": "forbidden_flour_bakery",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Croissant et viennoiseries interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الكرواسون والمعجنات من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "patate_douce"
+    ],
+    "image": "croissant_viennoiseries.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "biscuits_cookies",
+    "nom_fr": "Biscuits, cookies, kahk",
+    "nom_ar": "البسكويت والكوكيز والكحك",
+    "synonymes_fr": [
+      "biscuit",
+      "cookie",
+      "kahk"
+    ],
+    "synonymes_ar": [
+      "بسكويت",
+      "كوكيز",
+      "كحك"
+    ],
+    "categorie": "forbidden_flour_bakery",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Biscuits, cookies, kahk interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البسكويت والكوكيز والكحك من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "halva_tahini",
+      "fruits_secs",
+      "dattes"
+    ],
+    "image": "biscuits_cookies.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "kunafa_zalabia",
+    "nom_fr": "Desserts orientaux (kunafa/zalabia)",
+    "nom_ar": "الحلويات الشرقية",
+    "synonymes_fr": [
+      "kunafa",
+      "konafa",
+      "zalabia",
+      "basbousa"
+    ],
+    "synonymes_ar": [
+      "كنافة",
+      "زلابية"
+    ],
+    "categorie": "forbidden_starches",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Desserts orientaux (kunafa/zalabia) interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الحلويات الشرقية من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "halva_tahini",
+      "fruits_secs"
+    ],
+    "image": "kunafa_zalabia.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pizza_pies",
+    "nom_fr": "Pizza et tartes / fatayer",
+    "nom_ar": "البيتزا والفطائر",
+    "synonymes_fr": [
+      "pizza",
+      "fatayer",
+      "tarte"
+    ],
+    "synonymes_ar": [
+      "بيتزا",
+      "فطائر"
+    ],
+    "categorie": "forbidden_starches",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Pizza et tartes / fatayer interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البيتزا والفطائر من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "riz_types",
+      "courgette_aubergine_farcie"
+    ],
+    "image": "pizza_pies.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "couscous_quinoa",
+    "nom_fr": "Couscous et quinoa",
+    "nom_ar": "الكسكسي والكينوا",
+    "synonymes_fr": [
+      "couscous",
+      "quinoa"
+    ],
+    "synonymes_ar": [
+      "كسكسي",
+      "كينوا"
+    ],
+    "categorie": "forbidden_starches",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Couscous et quinoa interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الكسكسي والكينوا من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "riz_types"
+    ],
+    "image": "couscous_quinoa.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "biscuit_avoine_digestif",
+    "nom_fr": "Biscuit avoine / digestive",
+    "nom_ar": "بسكويت الشوفان والدايجستف",
+    "synonymes_fr": [
+      "avoine",
+      "digestive",
+      "oat"
+    ],
+    "synonymes_ar": [
+      "شوفان",
+      "دايجستف"
+    ],
+    "categorie": "forbidden_starches",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Biscuit avoine / digestive interdit selon le document.",
+    "description_ar": "حسب الوثيقة، بسكويت الشوفان والدايجستف من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "popcorn_naturel",
+      "noix"
+    ],
+    "image": "biscuit_avoine_digestif.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "soda_cola",
+    "nom_fr": "Sodas et cola",
+    "nom_ar": "المياه الغازية والكولا",
+    "synonymes_fr": [
+      "soda",
+      "cola",
+      "pepsi",
+      "coca"
+    ],
+    "synonymes_ar": [
+      "غازية",
+      "كولا"
+    ],
+    "categorie": "forbidden_drinks",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Sodas et cola interdits selon le document.",
+    "description_ar": "حسب الوثيقة، المياه الغازية والكولا من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "jus_emballes_naturels"
+    ],
+    "image": "soda_cola.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "boissons_energie",
+    "nom_fr": "Boissons energetiques",
+    "nom_ar": "مشروبات الطاقة",
+    "synonymes_fr": [
+      "energy",
+      "energetique",
+      "redbull"
+    ],
+    "synonymes_ar": [
+      "طاقة"
+    ],
+    "categorie": "forbidden_drinks",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Boissons energetiques interdites selon le document.",
+    "description_ar": "حسب الوثيقة، مشروبات الطاقة من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "cafe_turc",
+      "the_vert"
+    ],
+    "image": "boissons_energie.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "the_noir",
+    "nom_fr": "The noir / rouge",
+    "nom_ar": "الشاي الأحمر / الأسود",
+    "synonymes_fr": [
+      "the noir",
+      "thé noir",
+      "the rouge"
+    ],
+    "synonymes_ar": [
+      "شاي أحمر",
+      "شاي أسود"
+    ],
+    "categorie": "forbidden_drinks",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : The noir / rouge interdit selon le document.",
+    "description_ar": "حسب الوثيقة، الشاي الأحمر / الأسود من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "the_vert",
+      "thym_zaatar",
+      "cafe_turc"
+    ],
+    "image": "the_noir.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "eau_alcaline",
+    "nom_fr": "Eau alcaline / amelioree",
+    "nom_ar": "المياه القلوية والمحسنة",
+    "synonymes_fr": [
+      "eau alcaline"
+    ],
+    "synonymes_ar": [
+      "مياه قلوية"
+    ],
+    "categorie": "forbidden_drinks",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Eau alcaline / amelioree interdite selon le document.",
+    "description_ar": "حسب الوثيقة، المياه القلوية والمحسنة من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [],
+    "image": "eau_alcaline.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "biere_malt",
+    "nom_fr": "Biere / boissons au malt",
+    "nom_ar": "مشروبات الشعير والبيرة",
+    "synonymes_fr": [
+      "biere",
+      "malt",
+      "orge"
+    ],
+    "synonymes_ar": [
+      "شعير",
+      "بيرة"
+    ],
+    "categorie": "forbidden_drinks",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Biere / boissons au malt interdites selon le document.",
+    "description_ar": "حسب الوثيقة، مشروبات الشعير والبيرة من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "the_vert",
+      "cafe_turc"
+    ],
+    "image": "biere_malt.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "feves_lentilles_pois_chiches_haricots",
+    "nom_fr": "Feves, lentilles, pois chiches, haricots",
+    "nom_ar": "الفول والعدس والحمص والفاصوليا",
+    "synonymes_fr": [
+      "feve",
+      "lentille",
+      "pois chiche",
+      "haricot",
+      "foul"
+    ],
+    "synonymes_ar": [
+      "فول",
+      "عدس",
+      "حمص",
+      "فاصوليا"
+    ],
+    "categorie": "forbidden_legumes_greens",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Legumineuses interdites selon le document.",
+    "description_ar": "حسب الوثيقة، الفول والعدس والحمص والفاصوليا من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "veau",
+      "sardine"
+    ],
+    "image": "feves_lentilles_pois_chiches_haricots.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "feuilles_vertes",
+    "nom_fr": "Feuilles vertes (roquette, laitue, persil)",
+    "nom_ar": "الورقيات: جرجير، خس، بقدونس",
+    "synonymes_fr": [
+      "roquette",
+      "laitue",
+      "persil",
+      "salade verte"
+    ],
+    "synonymes_ar": [
+      "جرجير",
+      "خس",
+      "بقدونس"
+    ],
+    "categorie": "forbidden_legumes_greens",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Feuilles vertes interdites selon le document.",
+    "description_ar": "حسب الوثيقة، الورقيات: جرجير، خس، بقدونس من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "riz_types",
+      "pomme_de_terre"
+    ],
+    "image": "feuilles_vertes.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "feuilles_vigne_chou_epinards",
+    "nom_fr": "Feuilles de vigne, chou, epinards",
+    "nom_ar": "ورق العنب والكرنب والسبانخ",
+    "synonymes_fr": [
+      "feuille de vigne",
+      "chou",
+      "epinard"
+    ],
+    "synonymes_ar": [
+      "ورق عنب",
+      "كرنب",
+      "سبانخ"
+    ],
+    "categorie": "forbidden_legumes_greens",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Feuilles de vigne, chou, epinards interdits selon le document.",
+    "description_ar": "حسب الوثيقة، ورق العنب والكرنب والسبانخ من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "courgette_aubergine_farcie"
+    ],
+    "image": "feuilles_vigne_chou_epinards.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "salades",
+    "nom_fr": "Salades crues",
+    "nom_ar": "السلطات بأنواعها",
+    "synonymes_fr": [
+      "salade",
+      "salades"
+    ],
+    "synonymes_ar": [
+      "سلطة"
+    ],
+    "categorie": "forbidden_legumes_greens",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Salades crues interdites selon le document.",
+    "description_ar": "حسب الوثيقة، السلطات بأنواعها من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "courgette_aubergine_farcie"
+    ],
+    "image": "salades.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "pasteque_melon",
+    "nom_fr": "Pasteque et melon",
+    "nom_ar": "البطيخ والشمام",
+    "synonymes_fr": [
+      "pasteque",
+      "melon"
+    ],
+    "synonymes_ar": [
+      "بطيخ",
+      "شمام"
+    ],
+    "categorie": "forbidden_fruits_vegetables",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Pasteque et melon interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البطيخ والشمام من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "raisin",
+      "grenade",
+      "pomme_epluchee"
+    ],
+    "image": "pasteque_melon.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "orange_kiwi_citron",
+    "nom_fr": "Orange, kiwi, citron",
+    "nom_ar": "البرتقال والكيوي والليمون",
+    "synonymes_fr": [
+      "orange",
+      "kiwi",
+      "citron",
+      "agrume"
+    ],
+    "synonymes_ar": [
+      "برتقال",
+      "كيوي",
+      "ليمون"
+    ],
+    "categorie": "forbidden_fruits_vegetables",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Agrumes, kiwi interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البرتقال والكيوي والليمون من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "raisin",
+      "grenade",
+      "fraise",
+      "cerise"
+    ],
+    "image": "orange_kiwi_citron.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "avocat_papaye",
+    "nom_fr": "Avocat et papaye",
+    "nom_ar": "الأفوكادو والبابايا",
+    "synonymes_fr": [
+      "avocat",
+      "papaye"
+    ],
+    "synonymes_ar": [
+      "أفوكادو",
+      "بابايا"
+    ],
+    "categorie": "forbidden_fruits_vegetables",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Avocat et papaye interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الأفوكادو والبابايا من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "beurre_beldi",
+      "creme_naturelle"
+    ],
+    "image": "avocat_papaye.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "oignon_ail_cru",
+    "nom_fr": "Oignon et ail crus",
+    "nom_ar": "البصل والثوم النيء",
+    "synonymes_fr": [
+      "oignon",
+      "ail"
+    ],
+    "synonymes_ar": [
+      "بصل",
+      "ثوم"
+    ],
+    "categorie": "forbidden_fruits_vegetables",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Oignon et ail crus interdits selon le document.",
+    "description_ar": "حسب الوثيقة، البصل والثوم النيء من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "thym_zaatar",
+      "vinaigre_naturel"
+    ],
+    "image": "oignon_ail_cru.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "concombre_courgette_carotte",
+    "nom_fr": "Concombre, courgette, carotte",
+    "nom_ar": "الخيار والكوسة والجزر",
+    "synonymes_fr": [
+      "concombre",
+      "courgette",
+      "carotte"
+    ],
+    "synonymes_ar": [
+      "خيار",
+      "كوسة",
+      "جزر"
+    ],
+    "categorie": "forbidden_fruits_vegetables",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Concombre, courgette, carotte interdits selon le document.",
+    "description_ar": "حسب الوثيقة، الخيار والكوسة والجزر من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "pomme_de_terre",
+      "patate_douce"
+    ],
+    "image": "concombre_courgette_carotte.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "medicaments_chimiques",
+    "nom_fr": "Medicaments chimiques et complements",
+    "nom_ar": "الأدوية الكيميائية والمكملات",
+    "synonymes_fr": [
+      "medicament",
+      "médicament",
+      "complement",
+      "vitamine",
+      "traitement"
+    ],
+    "synonymes_ar": [
+      "دواء",
+      "أدوية",
+      "مكملات",
+      "فيتامينات",
+      "علاج"
+    ],
+    "categorie": "forbidden_meds_industrial",
+    "statut": "caution",
+    "autorisation_document": "caution",
+    "description_fr": "Selon le document : Le document les classe a eviter, mais ne jamais arreter un traitement sans avis medical.",
+    "description_ar": "حسب الوثيقة، يُذكر ضمن ما يُتجنّب، مع وجوب استشارة الطبيب.",
+    "recommandation_fr": "Ne jamais arreter ou modifier un traitement sans avis medical.",
+    "recommandation_ar": "لا توقف أو تعدّل أي علاج دون استشارة الطبيب.",
+    "alternatives_ids": [],
+    "image": "medicaments_chimiques.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": true,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "antibiotiques_tension_diabete",
+    "nom_fr": "Antibiotiques, traitements tension/diabete",
+    "nom_ar": "المضادات الحيوية وأدوية الضغط والسكر",
+    "synonymes_fr": [
+      "antibiotique",
+      "tension",
+      "diabete",
+      "insuline"
+    ],
+    "synonymes_ar": [
+      "مضاد حيوي",
+      "ضغط",
+      "سكر"
+    ],
+    "categorie": "forbidden_meds_industrial",
+    "statut": "caution",
+    "autorisation_document": "caution",
+    "description_fr": "Selon le document : Suivre imperativement l'avis medical ; ne jamais arreter ces traitements.",
+    "description_ar": "حسب الوثيقة، يُذكر ضمن ما يُتجنّب، مع وجوب استشارة الطبيب.",
+    "recommandation_fr": "Ne jamais arreter ou modifier un traitement sans avis medical.",
+    "recommandation_ar": "لا توقف أو تعدّل أي علاج دون استشارة الطبيب.",
+    "alternatives_ids": [],
+    "image": "antibiotiques_tension_diabete.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": true,
+    "date_mise_a_jour": "2026-06-14"
+  },
+  {
+    "id": "graines_concentrees",
+    "nom_fr": "Psyllium, graines de lin, chia",
+    "nom_ar": "بذور السيليوم والكتان والشيا",
+    "synonymes_fr": [
+      "psyllium",
+      "lin",
+      "chia"
+    ],
+    "synonymes_ar": [
+      "سيليوم",
+      "كتان",
+      "شيا"
+    ],
+    "categorie": "forbidden_meds_industrial",
+    "statut": "forbidden",
+    "autorisation_document": "forbidden",
+    "description_fr": "Selon le document : Graines concentrees interdites selon le document.",
+    "description_ar": "حسب الوثيقة، بذور السيليوم والكتان والشيا من الممنوعات.",
+    "recommandation_fr": "Classe interdit selon le document. Voir les alternatives proposees.",
+    "recommandation_ar": "مصنّف ممنوعاً حسب الوثيقة. انظر البدائل المقترحة.",
+    "alternatives_ids": [
+      "tahini_sesame",
+      "noix"
+    ],
+    "image": "graines_concentrees.png",
+    "source": "Document utilisateur : nidam_tayyibat_app_base (altayebaat-system-book)",
+    "niveau_confiance": "document",
+    "medical_warning": false,
+    "date_mise_a_jour": "2026-06-14"
+  }
+]
