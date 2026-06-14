@@ -108,6 +108,23 @@ git push -u origin main
 
 > Aucune connexion Internet n'est nécessaire pour utiliser l'application.
 
+### Dépannage : « Application non installée »
+
+Cette erreur vient presque toujours de la **signature de l'APK**, pas du téléphone.
+
+- **Cause principale** : un APK déjà installé (ou tenté) avec une signature
+  différente. Désormais la CI signe **tous** les builds avec une **clé stable**
+  (`ci/debug.keystore`, créée au premier build). Mais le tout premier APK
+  « stable » a une signature différente des anciens essais.
+  👉 **Désinstalle d'abord toute version précédente de Tayyibat**, puis installe
+  le nouvel APK. Ensuite, toutes les mises à jour s'installeront sans souci.
+- **Play Protect** : si un message « Application potentiellement dangereuse »
+  apparaît, choisis **« Installer quand même »**.
+- **Sources inconnues** : autorise l'app qui ouvre l'APK (gestionnaire de
+  fichiers / navigateur) à installer des applications inconnues.
+- **Téléchargement** : vérifie que l'APK est **complètement** téléchargé puis
+  bien **extrait du .zip** (on installe `app-release.apk`, pas le `.zip`).
+
 ---
 
 ## 6. Modifier la base alimentaire

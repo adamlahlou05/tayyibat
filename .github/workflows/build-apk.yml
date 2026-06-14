@@ -3,11 +3,19 @@ name: Build APK Tayyibat
 # Compile l'APK Android dans le cloud, sans rien installer sur ton PC.
 # Se declenche a chaque "push", et peut aussi etre lance a la main
 # depuis l'onglet "Actions" de GitHub (bouton "Run workflow").
+#
+# IMPORTANT : tous les builds sont signes avec UNE SEULE cle stable
+# (ci/debug.keystore), generee automatiquement au premier build et
+# enregistree dans le depot. Ainsi l'APK garde toujours la meme signature
+# et s'installe / se met a jour sans l'erreur "Application non installee".
 
 on:
   push:
     branches: ["main", "master"]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -30,6 +38,35 @@ jobs:
           flutter-version: "3.24.5"
           cache: true
 
+      - name: Generer la cle de signature stable (une seule fois)
+        run: |
+          if [ ! -f ci/debug.keystore ]; then
+            echo "Aucune cle trouvee : generation d'une cle stable..."
+            mkdir -p ci
+            keytool -genkeypair -v \
+              -keystore ci/debug.keystore \
+              -storepass android -keypass android \
+              -alias androiddebugkey \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Tayyibat, O=Tayyibat, C=FR"
+            git config user.name "github-actions"
+            git config user.email "actions@github.com"
+            git add -f ci/debug.keystore
+            git commit -m "ci: cle de signature stable [skip ci]"
+            if git push; then
+              echo "Cle generee et enregistree dans le depot."
+            else
+              echo "::warning::Impossible d'enregistrer la cle dans le depot. Active 'Read and write permissions' dans Settings > Actions > General > Workflow permissions, puis relance le workflow pour une signature durable."
+            fi
+          else
+            echo "Cle existante reutilisee (signature stable)."
+          fi
+
+      - name: Installer la cle comme cle de signature
+        run: |
+          mkdir -p ~/.android
+          cp ci/debug.keystore ~/.android/debug.keystore
+
       - name: Generer la partie Android (android/ n'est pas versionne)
         run: flutter create --org com.tayyibat --project-name tayyibat --platforms=android .
 
@@ -45,6 +82,12 @@ jobs:
 
       - name: Construire l'APK (release)
         run: flutter build apk --release
+
+      - name: Verifier la signature de l'APK
+        run: |
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -r | head -n 1)
+          echo "apksigner: $APKSIGNER"
+          "$APKSIGNER" verify --print-certs --verbose build/app/outputs/flutter-apk/app-release.apk || true
 
       - name: Publier l'APK comme artefact telechargeable
         uses: actions/upload-artifact@v4
